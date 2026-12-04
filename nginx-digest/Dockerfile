@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 LABEL maintainer="joelnbarnham@gmail.com"
 
 ENV NGINX_VERSION=1.21.6
